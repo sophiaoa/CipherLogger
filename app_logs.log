@@ -1,0 +1,11 @@
+2025-12-16 20:16:00 [main] INFO  org.example.Main - Програма шифрування запустилася.
+2025-12-16 20:16:14 [main] INFO  org.example.Main - Програма шифрування запустилася.
+2025-12-16 20:16:23 [main] DEBUG org.example.Main - Користувач ввів текст довжиною 13 символів
+2025-12-16 20:16:27 [main] DEBUG org.example.Main - Обрано ключ: 'а' (код: 1072)
+2025-12-16 20:16:33 [main] INFO  org.example.Main - Починаємо процес шифрування у файл: secret.txt
+2025-12-16 20:16:33 [main] DEBUG org.example.FileService - FileService: відкриваю потік запису для 'secret.txt' з ключем 1072
+2025-12-16 20:16:33 [main] DEBUG org.example.FileService - FileService: запис байтів завершено.
+2025-12-16 20:16:33 [main] INFO  org.example.Main - Операція запису завершена успішно.
+2025-12-16 20:16:33 [main] DEBUG org.example.FileService - FileService: відкриваю потік читання з 'secret.txt'
+2025-12-16 20:16:33 [main] INFO  org.example.Main - Операція читання завершена успішно.
+2025-12-16 20:16:33 [main] INFO  org.example.Main - Програма завершила роботу.
